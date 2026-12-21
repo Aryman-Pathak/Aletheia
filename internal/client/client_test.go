@@ -14,13 +14,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Anon-HP/Aletheia/internal/api"
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
-	"github.com/Anon-HP/Aletheia/internal/mempool"
-	"github.com/Anon-HP/Aletheia/internal/miner"
-	"github.com/Anon-HP/Aletheia/internal/node"
-	"github.com/Anon-HP/Aletheia/internal/routing"
+	"github.com/Aryman-Pathak/Aletheia/internal/api"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/mempool"
+	"github.com/Aryman-Pathak/Aletheia/internal/miner"
+	"github.com/Aryman-Pathak/Aletheia/internal/node"
+	"github.com/Aryman-Pathak/Aletheia/internal/routing"
 )
 
 // Tests mine at difficulty 8 (2^8 hashes per block on average); every other

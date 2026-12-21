@@ -15,10 +15,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
-	"github.com/Anon-HP/Aletheia/internal/mempool"
-	"github.com/Anon-HP/Aletheia/internal/node"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/mempool"
+	"github.com/Aryman-Pathak/Aletheia/internal/node"
 )
 
 // ErrMalformed: a request or response field could not be decoded (bad JSON,

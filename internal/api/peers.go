@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
-	"github.com/Anon-HP/Aletheia/internal/node"
-	"github.com/Anon-HP/Aletheia/internal/routing"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/node"
+	"github.com/Aryman-Pathak/Aletheia/internal/routing"
 )
 
 // PeerTransport is the HTTP implementation of node.Broadcaster (DOMAINS §3.5,

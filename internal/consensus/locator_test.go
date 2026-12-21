@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/Anon-HP/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
 )
 
 // lenBound is DR-14's bound: 10 + ceil(log2(tip+1)) + 1.

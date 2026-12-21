@@ -1,3 +1,3 @@
-module github.com/Anon-HP/Aletheia
+module github.com/Aryman-Pathak/Aletheia
 
 go 1.22

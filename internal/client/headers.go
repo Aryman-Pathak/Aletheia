@@ -15,9 +15,9 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/Anon-HP/Aletheia/internal/api"
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/api"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
 )
 
 // Header synchronisation errors. A rejected answer never changes the stored
