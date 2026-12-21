@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
 )
 
 // waitGoroutines fails the test unless the goroutine count drops back to

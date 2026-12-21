@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/Anon-HP/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
 )
 
 // Block locator (DR-14): how two parties holding different chains find a

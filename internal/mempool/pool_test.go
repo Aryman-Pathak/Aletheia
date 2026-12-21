@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Anon-HP/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
 )
 
 func acct(i int) core.Hash {

@@ -4,8 +4,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
 )
 
 // Chain selection (DECISIONS DR-7, DR-14; CD-27): the longest valid chain by

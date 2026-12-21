@@ -1,8 +1,8 @@
 package node
 
 import (
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
 )
 
 // Broadcaster is the node's view of its peers. The node calls it without

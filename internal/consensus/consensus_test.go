@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Anon-HP/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
 )
 
 // testParams uses a low difficulty so that tests mine in milliseconds.

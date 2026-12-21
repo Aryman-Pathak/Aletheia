@@ -28,12 +28,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Anon-HP/Aletheia/internal/api"
-	"github.com/Anon-HP/Aletheia/internal/client"
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
-	"github.com/Anon-HP/Aletheia/internal/node"
-	"github.com/Anon-HP/Aletheia/internal/routing"
+	"github.com/Aryman-Pathak/Aletheia/internal/api"
+	"github.com/Aryman-Pathak/Aletheia/internal/client"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/node"
+	"github.com/Aryman-Pathak/Aletheia/internal/routing"
 )
 
 // testDifficulty keeps in-process mining fast: 2^18 hashes per block on

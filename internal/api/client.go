@@ -13,10 +13,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Anon-HP/Aletheia/internal/consensus"
-	"github.com/Anon-HP/Aletheia/internal/core"
-	"github.com/Anon-HP/Aletheia/internal/node"
-	"github.com/Anon-HP/Aletheia/internal/routing"
+	"github.com/Aryman-Pathak/Aletheia/internal/consensus"
+	"github.com/Aryman-Pathak/Aletheia/internal/core"
+	"github.com/Aryman-Pathak/Aletheia/internal/node"
+	"github.com/Aryman-Pathak/Aletheia/internal/routing"
 )
 
 // maxResponseBody bounds what the client reads from one answer (a whole
